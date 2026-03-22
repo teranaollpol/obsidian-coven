@@ -4,3 +4,4 @@
 - 2026-03-11: fix mint logic edge case
 - 2026-03-16: update contract compiler
 - 2026-03-20: update README with setup instructions
+- 2026-03-22: bump dependency versions
