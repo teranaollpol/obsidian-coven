@@ -6,3 +6,4 @@
 - 2026-03-20: update README with setup instructions
 - 2026-03-22: bump dependency versions
 - 2026-03-22: add opensea metadata fields
+- 2026-03-24: add CI workflow
