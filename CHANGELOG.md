@@ -10,3 +10,4 @@
 - 2026-03-24: update contract compiler
 - 2026-03-24: tweak gas limits in config
 - 2026-03-26: reduce contract size
+- 2026-03-26: add collection config
