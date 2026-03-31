@@ -13,3 +13,4 @@
 - 2026-03-26: add collection config
 - 2026-03-28: add tests for the allowlist
 - 2026-03-29: update README with setup instructions
+- 2026-03-31: add security notes
