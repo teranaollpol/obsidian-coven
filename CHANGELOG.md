@@ -16,3 +16,4 @@
 - 2026-03-31: add security notes
 - 2026-04-02: add batch mint support
 - 2026-04-05: reduce contract size
+- 2026-04-05: add metadata generation script
