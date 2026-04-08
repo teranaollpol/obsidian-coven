@@ -18,3 +18,4 @@
 - 2026-04-05: reduce contract size
 - 2026-04-05: add metadata generation script
 - 2026-04-05: update README with setup instructions
+- 2026-04-08: bump dependency versions
