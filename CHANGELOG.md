@@ -19,3 +19,4 @@
 - 2026-04-05: add metadata generation script
 - 2026-04-05: update README with setup instructions
 - 2026-04-08: bump dependency versions
+- 2026-04-08: add opensea metadata fields
