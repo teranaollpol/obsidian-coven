@@ -20,3 +20,4 @@
 - 2026-04-05: update README with setup instructions
 - 2026-04-08: bump dependency versions
 - 2026-04-08: add opensea metadata fields
+- 2026-04-10: add opensea metadata fields
