@@ -23,3 +23,4 @@
 - 2026-04-10: add opensea metadata fields
 - 2026-04-30: add opensea metadata fields
 - 2026-04-30: add .env.example
+- 2026-05-01: configure hardhat network
