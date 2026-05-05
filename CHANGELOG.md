@@ -28,3 +28,4 @@
 - 2026-05-03: clean up unused imports
 - 2026-05-03: clean up unused imports
 - 2026-05-05: fix nonce handling in mint
+- 2026-05-05: fix mint logic edge case
