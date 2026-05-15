@@ -30,3 +30,4 @@
 - 2026-05-05: fix nonce handling in mint
 - 2026-05-05: fix mint logic edge case
 - 2026-05-13: refactor contract for gas efficiency
+- 2026-05-15: bump dependency versions
