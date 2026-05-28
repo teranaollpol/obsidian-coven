@@ -31,3 +31,4 @@
 - 2026-05-05: fix mint logic edge case
 - 2026-05-13: refactor contract for gas efficiency
 - 2026-05-15: bump dependency versions
+- 2026-05-28: add whitelist merkle verification
