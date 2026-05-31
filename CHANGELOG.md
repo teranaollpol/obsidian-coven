@@ -36,3 +36,4 @@
 - 2026-05-30: refactor contract for gas efficiency
 - 2026-05-31: bump dependency versions
 - 2026-05-31: add CI workflow
+- 2026-05-31: add frontend skeleton
