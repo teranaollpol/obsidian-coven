@@ -34,3 +34,4 @@
 - 2026-05-28: add whitelist merkle verification
 - 2026-05-30: update README with setup instructions
 - 2026-05-30: refactor contract for gas efficiency
+- 2026-05-31: bump dependency versions
