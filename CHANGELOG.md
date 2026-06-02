@@ -39,3 +39,4 @@
 - 2026-05-31: add frontend skeleton
 - 2026-06-02: add frontend skeleton
 - 2026-06-02: update README with setup instructions
+- 2026-06-02: wire up wallet connect
