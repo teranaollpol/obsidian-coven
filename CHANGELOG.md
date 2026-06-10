@@ -40,3 +40,4 @@
 - 2026-06-02: add frontend skeleton
 - 2026-06-02: update README with setup instructions
 - 2026-06-02: wire up wallet connect
+- 2026-06-10: reduce contract size
