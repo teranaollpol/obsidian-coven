@@ -42,3 +42,4 @@
 - 2026-06-02: wire up wallet connect
 - 2026-06-10: reduce contract size
 - 2026-06-11: document deployment steps
+- 2026-06-16: add security notes
