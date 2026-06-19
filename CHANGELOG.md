@@ -43,3 +43,4 @@
 - 2026-06-10: reduce contract size
 - 2026-06-11: document deployment steps
 - 2026-06-16: add security notes
+- 2026-06-19: add pinata upload helper
