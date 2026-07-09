@@ -47,3 +47,4 @@
 - 2026-06-23: add collection config
 - 2026-07-09: fix nonce handling in mint
 - 2026-07-09: fix royalty calculation
+- 2026-07-09: document deployment steps
