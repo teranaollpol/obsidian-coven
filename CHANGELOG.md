@@ -46,3 +46,4 @@
 - 2026-06-19: add pinata upload helper
 - 2026-06-23: add collection config
 - 2026-07-09: fix nonce handling in mint
+- 2026-07-09: fix royalty calculation
