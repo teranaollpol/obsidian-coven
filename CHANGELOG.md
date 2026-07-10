@@ -48,3 +48,4 @@
 - 2026-07-09: fix nonce handling in mint
 - 2026-07-09: fix royalty calculation
 - 2026-07-09: document deployment steps
+- 2026-07-10: add metadata generation script
