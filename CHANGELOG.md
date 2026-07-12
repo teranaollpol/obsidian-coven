@@ -51,3 +51,4 @@
 - 2026-07-10: add metadata generation script
 - 2026-07-10: style landing page
 - 2026-07-10: configure hardhat network
+- 2026-07-12: add batch mint support
