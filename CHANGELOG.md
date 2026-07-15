@@ -53,3 +53,4 @@
 - 2026-07-10: configure hardhat network
 - 2026-07-12: add batch mint support
 - 2026-07-12: fix nonce handling in mint
+- 2026-07-15: update license headers
