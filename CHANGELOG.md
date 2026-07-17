@@ -56,3 +56,4 @@
 - 2026-07-15: update license headers
 - 2026-07-17: add whitelist merkle verification
 - 2026-07-17: document deployment steps
+- 2026-07-17: configure hardhat network
