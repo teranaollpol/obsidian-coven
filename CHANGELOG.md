@@ -59,3 +59,4 @@
 - 2026-07-17: configure hardhat network
 - 2026-08-06: update README with setup instructions
 - 2026-08-06: add initial project scaffold
+- 2026-08-06: add security notes
